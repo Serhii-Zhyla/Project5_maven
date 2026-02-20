@@ -1,0 +1,1 @@
+# Project5_maven Учебный Maven‑проект с тестовыми классами. Проект создан для практики Java, работы с IntelliJ IDEA и освоения основ тестирования. ## 📌 Технологии - Java 20 - Maven - JUnit 5 - IntelliJ IDEA ## 🚀 Запуск проекта Собрать проект: ```bash mvn clean install
